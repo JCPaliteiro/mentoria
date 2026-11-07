@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Cinzel:wght@500;600&family=Jost:wght@400;500;600&display=swap">
 <style>
-/* Mentoria DLM · página principal v1 · 7 nov 2026. Mesmas cores e letras da página dos planos e das terapias (Faixa A). */
+/* Mentoria DLM · página principal v2 · 7 nov 2026 (foto e bio: 50+ cursos e retiros). Mesmas cores e letras da página dos planos e das terapias (Faixa A). */
 :root{
   --cream:#FBF6EC; --cream-deep:#F3EAD3; --card:#FFFFFF;
   --ink:#2A2018; --ink-soft:#5f5446;
@@ -69,6 +69,10 @@ ol.steps li{counter-increment:s;background:var(--card);border:1px solid var(--li
 ol.steps li::before{content:counter(s);position:absolute;left:20px;top:16px;width:38px;height:38px;border-radius:50%;background:var(--gold-soft);color:var(--indigo);font-family:var(--serif);font-size:1.5rem;font-weight:600;display:flex;align-items:center;justify-content:center}
 ol.steps b{display:block;font-family:var(--serif);font-size:1.4rem;font-weight:600;color:var(--indigo);line-height:1.25;margin-bottom:2px}
 ol.steps p{margin:0;color:var(--ink-soft)}
+.who{display:flex;align-items:center;gap:22px}
+.who img{width:160px;height:160px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 10px 26px rgba(120,90,40,.18)}
+.who > div{display:flex;flex-direction:column;gap:6px}
+@media (max-width:520px){.who{flex-direction:column;text-align:center}}
 .facts{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 34px;font-size:1rem;color:var(--ink-soft);text-align:center}
 .facts b{display:block;font-family:var(--serif);font-size:2rem;font-weight:600;color:var(--indigo);line-height:1.1}
 .plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
@@ -164,13 +168,18 @@ footer p{margin:0}
   </section>
 
   <section class="panel" aria-labelledby="quem">
-    <p class="eyebrow">Quem te acompanha</p>
-    <h2 id="quem">João Carlos Paliteiro</h2>
+    <div class="who">
+      <img src="joao-carlos-paliteiro-v1.jpg" width="160" height="160" alt="João Carlos Paliteiro" loading="lazy">
+      <div>
+        <p class="eyebrow">Quem te acompanha</p>
+        <h2 id="quem">João Carlos Paliteiro</h2>
+      </div>
+    </div>
     <p>Terapeuta, canal, mentor e formador espiritual. Fui engenheiro eletrotécnico e investigador antes de me dedicar por inteiro à Cura e à Canalização, há mais de 22 anos. Criei o Divine Presence Healing™ e a Divine Light Mentoring™. Sempre senti uma vontade grande de guiar, muito antes de saber o nome destas coisas.</p>
     <div class="facts">
       <span><b>22+</b>anos de Cura e Canalização</span>
       <span><b>16.000+</b>atendimentos</span>
-      <span><b>40+</b>cursos</span>
+      <span><b>50+</b>cursos e retiros</span>
     </div>
     <blockquote class="voice">O mentor não é aquela pessoa que tem todas as respostas, nem a pessoa que tem tudo resolvido. É uma pessoa em constante movimento interno, que só se move com base no que faz sentido.<cite>— das aulas do Curso Divine Light Mentoring™</cite></blockquote>
   </section>
